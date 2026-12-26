@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><radialGradient id="b" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#2A8A6A"/><stop offset="1" stop-color="#0F4535"/></radialGradient></defs><rect width="1024" height="1024" fill="url(#b)"/><g transform="translate(512 345) scale(0.975)">
+<path d="M-180 0L-215-190L-105-95L0-245L105-95L215-190L180 0Z" fill="#F2C14E" stroke="#F2C14E" stroke-width="24" stroke-linejoin="round"/>
+<path d="M-186-8H186V28Q0 52-186 28Z" fill="#D99A2B"/>
+<circle cx="-215" cy="-200" r="27" fill="#FFE29A"/><circle cx="215" cy="-200" r="27" fill="#FFE29A"/><circle cx="0" cy="-258" r="31" fill="#FFE29A"/>
+<path transform="translate(-42 -125) scale(0.84)" fill="#C62839" d="M50 98C10 66 2 48 2 30C2 0 40-4 50 24C60-4 98 0 98 30C98 48 90 66 50 98Z"/></g><path d="M262 640Q250 330 512 330Q774 330 762 640Z" fill="#1B1F23"/><path d="M322 660Q310 400 512 392Q714 400 702 660Z" fill="#F6D3B3"/><path d="M318 520Q350 372 512 372Q674 372 706 520Q600 470 512 420Q424 470 322 520Z" fill="#1B1F23"/><g transform="translate(422 548) scale(-1.26 1.26)">
+<clipPath id="e422548"><path d="M-50 4Q-6-40 52-22Q40 34-4 32Q-36 30-50 4Z"/></clipPath>
+<path d="M-50 4Q-6-40 52-22Q40 34-4 32Q-36 30-50 4Z" fill="#fff"/>
+<g clip-path="url(#e422548)"><circle cx="-16" cy="4" r="23" fill="#1B1F23"/><circle cx="-24" cy="-3" r="7" fill="#fff"/>
+<path d="M-60-60H70V-24Q0-26-60 10Z" fill="#F6D3B3"/></g>
+<path d="M-56 6Q-6-34 66-34" fill="none" stroke="#1B1F23" stroke-width="10" stroke-linecap="round"/></g><g transform="translate(602 548) scale(1.26 1.26)">
+<clipPath id="e602548"><path d="M-50 4Q-6-40 52-22Q40 34-4 32Q-36 30-50 4Z"/></clipPath>
+<path d="M-50 4Q-6-40 52-22Q40 34-4 32Q-36 30-50 4Z" fill="#fff"/>
+<g clip-path="url(#e602548)"><circle cx="16" cy="4" r="23" fill="#1B1F23"/><circle cx="24" cy="-3" r="7" fill="#fff"/>
+<path d="M-60-60H70V-24Q0-26-60 10Z" fill="#F6D3B3"/></g>
+<path d="M-56 6Q-6-34 66-34" fill="none" stroke="#1B1F23" stroke-width="10" stroke-linecap="round"/></g><g transform="rotate(-5 512 860)"><rect x="196" y="622" width="632" height="640" rx="56" fill="#FFFDF7" stroke="#0C3529" stroke-width="10"/><g transform="translate(382 700) scale(2.6)" fill="#1B1F23"><path d="M50 2C10 29 2 45 2 60C2 86 40 89 50 65C60 89 98 86 98 60C98 45 90 29 50 2Z"/><path d="M50 50Q50 86 30 98L70 98Q50 86 50 50Z"/></g><text x="238" y="806" font-family="Georgia,DejaVu Serif,serif" font-weight="700" font-size="130" fill="#1B1F23">Q</text></g><rect x="270" y="598" width="60" height="100" rx="30" fill="#F6D3B3" stroke="#0C3529" stroke-width="6"/><rect x="342" y="598" width="60" height="100" rx="30" fill="#F6D3B3" stroke="#0C3529" stroke-width="6"/><rect x="622" y="598" width="60" height="100" rx="30" fill="#F6D3B3" stroke="#0C3529" stroke-width="6"/><rect x="694" y="598" width="60" height="100" rx="30" fill="#F6D3B3" stroke="#0C3529" stroke-width="6"/></svg>
